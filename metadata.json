@@ -1,0 +1,5 @@
+{
+  "name": "T.E photo ai recreator",
+  "description": "An AI-powered tool to recreate your photos. Upload an image, choose a portrait mode and background style, and the AI will generate a completely new, high-resolution photo while preserving the original identities.",
+  "requestFramePermissions": []
+}
